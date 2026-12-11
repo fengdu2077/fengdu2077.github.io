@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>林小渡 · AI 探索者个人主页</title>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --card: #ffffff;
+      --text: #18181b;
+      --muted: #64748b;
+      --accent: #ea580c;
+      --accent-soft: #fff7ed;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 40px 20px 64px;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; }
+    .hero {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+      margin-bottom: 24px;
+      box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 32px; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .intro { color: var(--muted); font-size: 16px; }
+    .section-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 28px 0 14px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+    }
+    .card-tag {
+      font-size: 12px;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .card h3 { font-size: 17px; margin-bottom: 8px; }
+    .card p { font-size: 14px; color: var(--muted); }
+    .footer {
+      margin-top: 36px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .links { margin-top: 18px; display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .btn-primary { background: var(--text); color: #fff; }
+    .btn-ghost { background: #f1f5f9; color: var(--text); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <span class="badge">AI 效率实践者 · 非程序员跨界折腾中</span>
+      <h1>你好，我是林小渡</h1>
+      <p class="intro">不会手写复杂代码，平时专心研究怎么用自然语言让 AI 帮普通人解决工作和生活里的实际麻烦，定期整理实用提示词和轻量小工具。</p>
+      <div class="links">
+        <a class="btn btn-primary" href="#works">看我折腾的小作品</a>
+        <a class="btn btn-ghost" href="#contact">联系与交流</a>
+      </div>
+    </section>
+
+    <h2 class="section-title" id="works">最近做完的三个 AI 小实验</h2>
+    <section class="grid">
+      <article class="card">
+        <div class="card-tag">效率工具</div>
+        <h3>离线公众号排版器</h3>
+        <p>本地浏览器直接打开就能用，把大模型生成的星号井号一键转成干净微信排版。</p>
+      </article>
+      <article class="card">
+        <div class="card-tag">科普互动</div>
+        <h3>火箭回收 3D 演示页</h3>
+        <p>靠几轮提示词配合本地 AI 助手生成单页动画，给孩子讲原理一目了然。</p>
+      </article>
+      <article class="card">
+        <div class="card-tag">资料整理</div>
+        <h3>个人常用提示词库</h3>
+        <p>按写周报、拆长文档、改英文邮件分类收纳，打开网址随时复制。</p>
+      </article>
+    </section>
+
+    <h2 class="section-title" id="contact">常驻坐标</h2>
+    <section class="card">
+      <p>平时主要在公众号「风渡2077」和即刻分享非程序员上手 AI 工具的踩坑记录，欢迎留言交流你最近在折腾的好玩东西。</p>
+    </section>
+
+    <footer class="footer">
+      本页面由 AI 辅助生成并托管于 GitHub Pages
+    </footer>
+  </main>
+</body>
+</html>
